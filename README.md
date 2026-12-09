@@ -1,2 +1,1 @@
-Проект «Посмотри в окно». VS Code: File -> Open Folder -> эта папка -> открыть index.html (Live Server или двойной клик). Нужен интернет: видео и карточки приходят из API.
-Ссылка на репозиторий: вставьте сюда адрес вашего репозитория на GitHub.
+git@github.com:ghostlyann/posmotri-v-okno-ad.git
